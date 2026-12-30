@@ -1,0 +1,7 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:res.group,name:group_product_cost_invisible_admin"
+msgid "Product Cost Administrator"
+msgstr "Administrador de costos de producte"
